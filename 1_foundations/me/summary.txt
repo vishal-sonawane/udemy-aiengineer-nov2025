@@ -1,2 +1,13 @@
-My name is Ed Donner. I'm an entrepreneur, software engineer and data scientist. I'm originally from London, England, but I moved to NYC in 2000.
-I love all foods, particularly French food, but strangely I'm repelled by almost all forms of cheese. I'm not allergic, I just hate the taste! I make an exception for cream cheese and mozarella though - cheesecake and pizza are the greatest.
+Hello, I am Vishal Sonawane. Operating as a Lead Software Engineer with 12+ years of Python expertise, specializing in AWS serverless architecture, data engineering, solving big data problems, onboarding AI solutions - my background aligns perfectly with your needs for analyzing, designing, and improving software applications on big data and data engineering stack.
+In my current role as a Technical Project Manager at Quinnox Consulting, I lead diverse teams in developing AWS serverless architecture. This experience has honed my ability to design strategic technical solutions, improve application performance, and provide architectural guidance, ensuring high-level project delivery.
+Please find my Resume attached. Looking forward to hearing back from you on next steps.
+Also, quick inline summary of my profile:
+Total Exp: 12 years
+ Relevant Exp on Bigdata: 10 years
+ Relevant Exp on Data Engineering: 8 years
+ Relevant Exp on AI/ML: 5 years
+ Notice Period: 2-2.5 months
+ CCTC: 38 LPA
+ ECTC: 55 LPA
+ Current Location: Pune
+ Preferred Location:Pune, Bangalore
